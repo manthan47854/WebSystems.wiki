@@ -42,5 +42,7 @@ To retain a static IP address for your EC2 instance, use an Elastic IP (EIP). An
 2. Associate the Elastic IP with your Instance:**
 
 * After allocation, select the Elastic IP, click on Actions, and choose Associate Elastic IP address.
-* Select the instance you wish to associate with the EIP and click Associate.<br>
+* Select the instance you wish to associate with the EIP and click Associate.
+
+<br><br>
 By using an Elastic IP, you ensure that your instance retains a consistent public IP address, making it easier to manage and connect to your services.
