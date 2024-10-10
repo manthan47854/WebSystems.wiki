@@ -1,5 +1,5 @@
 Dockerfile:
-# Use an official nginx image as the base image
+`# Use an official nginx image as the base image
 FROM nginx:alpine
 
 # Set the working directory inside the container
@@ -12,4 +12,4 @@ COPY . .
 EXPOSE 80
 
 # Start nginx
-CMD ["nginx", "-g", "daemon off;"]
+CMD ["nginx", "-g", "daemon off;"]`
